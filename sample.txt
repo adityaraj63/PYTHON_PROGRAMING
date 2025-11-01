@@ -1,0 +1,4 @@
+Hello Aditya!
+Welcome to Python File Handling.
+This is the first line written using write().
+This new line was appended at the end.

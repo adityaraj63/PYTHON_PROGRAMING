@@ -1,0 +1,12 @@
+{
+    "name": "Aditya",
+    "age": 21,
+    "department": "Computer Science",
+    "skills": [
+        "Python",
+        "Java",
+        "Machine Learning",
+        "Data Science"
+    ],
+    "is_graduated": true
+}
